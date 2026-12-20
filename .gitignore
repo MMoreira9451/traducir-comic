@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Datos locales y entregas
+.env
+.env.*
+/originales/
+/trabajo/
+/salida/
+/lectura/
+/ensayo/
+
+# Escritorio
+.DS_Store
+Thumbs.db
