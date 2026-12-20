@@ -17,9 +17,20 @@
 
 Vega intenta comunicarse con la Tierra. Miso, su copiloto, tiene una petición urgente.
 
-| Original en inglés | Rotulación en español latino |
-| :---: | :---: |
-| [![Vega pregunta “Mission control, do you read me?”. Miso responde “Loud and clear. Send tuna.”](examples/original.jpg)](examples/original.jpg) | [![Vega pregunta “Control de misión, ¿me reciben?”. Miso responde “¡Fuerte y claro! Envíen atún.”](docs/media/traducida.jpg)](examples/comic.pdf) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%" align="center">Original en inglés</th>
+      <th width="50%" align="center">Rotulación en español latino</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%"><a href="examples/original.jpg"><img src="examples/original.jpg" width="100%" alt="Vega pregunta “Mission control, do you read me?”. Miso responde “Loud and clear. Send tuna.”"></a></td>
+      <td width="50%"><a href="examples/comic.pdf"><img src="docs/media/traducida.jpg" width="100%" alt="Vega pregunta “Control de misión, ¿me reciben?”. Miso responde “¡Fuerte y claro! Envíen atún.”"></a></td>
+    </tr>
+  </tbody>
+</table>
 
 **Modo normal** · Recibes un PDF por capítulo con la traducción dentro de los globos. Puedes leerlo sin marcas de reparto ni notas de actuación.
 
@@ -37,13 +48,15 @@ Vega intenta comunicarse con la Tierra. Miso, su copiloto, tiene una petición u
 
 Necesitas **Codex**, **Git**, **Python 3.10 o posterior** y **uv**. Para importar y revisar PDF, instala las herramientas de **Poppler** (`pdftoppm`, `pdfinfo` y `pdftotext`). La primera vez que ejecutes el script, `uv` instalará Pillow y ReportLab.
 
-En macOS o Linux, con acceso al repositorio, ejecuta este comando en la terminal.
+Si ya tienes la skill instalada, pasa a [Cómo usarla](#cómo-usarla). Para instalarla en macOS o Linux, usa una cuenta con acceso al repositorio.
 
 ```bash
-git clone https://github.com/MMoreira9451/traducir-comic.git "${CODEX_HOME:-$HOME/.codex}/skills/traducir-comic"
+skills="${CODEX_HOME:-$HOME/.codex}/skills"
+git clone https://github.com/MMoreira9451/traducir-comic.git \
+  "$skills/traducir-comic"
 ```
 
-Abre una conversación nueva en Codex y escribe `$traducir-comic`. Si ya tienes la skill instalada, puedes saltarte este paso de instalación.
+Abre una conversación nueva en Codex y escribe `$traducir-comic`.
 
 ## Cómo usarla
 
@@ -52,21 +65,23 @@ Adjunta imágenes, capturas o un PDF. También puedes pegar un enlace a un lecto
 **Para leer un capítulo**
 
 ```text
-$traducir-comic Traduce el capítulo adjunto en modo normal. Entrégame solo el PDF.
+$traducir-comic Traduce el capítulo adjunto en modo normal.
+Entrégame solo el PDF.
 ```
 
 **Para ensayar con el elenco**
 
 ```text
-$traducir-comic Traduce este episodio en modo doblaje. Conserva las pausas
-y marca los pensamientos para que podamos distinguirlos de los diálogos.
+$traducir-comic Traduce este episodio en modo doblaje.
+Conserva las pausas y distingue los pensamientos de los diálogos.
 ```
 
 **Para organizar una serie**
 
 ```text
-$traducir-comic Traduce todos los capítulos de este enlace en modo doblaje.
-Usa una carpeta por capítulo y mantén los nombres de los personajes en toda la serie.
+$traducir-comic Traduce todos los capítulos de este enlace
+en modo doblaje. Usa una carpeta por capítulo y mantén los nombres
+de los personajes en toda la serie.
 ```
 
 Cuando pidas varios capítulos, la entrega sigue la numeración de la obra. Así queda la carpeta de la demostración en modo doblaje.
@@ -84,8 +99,9 @@ Codex lee la escena, traduce los diálogos y ubica los globos. El script de Pyth
 Desde la raíz del repositorio, genera cada versión en una carpeta nueva o vacía.
 
 ```bash
-uv run scripts/comic.py generar examples/capitulo.json --modo normal --salida lectura
-uv run scripts/comic.py generar examples/capitulo.json --modo doblaje --salida ensayo
+ficha="examples/capitulo.json"
+uv run scripts/comic.py generar "$ficha" --modo normal --salida lectura
+uv run scripts/comic.py generar "$ficha" --modo doblaje --salida ensayo
 ```
 
 <details>
@@ -93,9 +109,9 @@ uv run scripts/comic.py generar examples/capitulo.json --modo doblaje --salida e
 
 Abre la [ficha de la escena](examples/capitulo.json). Edita `texto` para cambiar lo que se lee en la viñeta y lo que dice el personaje en el guion. Edita `nota` para dirigir la interpretación sin cambiar el diálogo.
 
-- **Rotulación.** Las cuatro coordenadas de `caja` indican izquierda, arriba, derecha y abajo como porcentajes de la imagen. Usa `cubrir` para tapar las letras originales sin tocar el contorno del globo.
-- **Interpretación.** Identifica al personaje en `voz`. Para una pausa o un gesto, añade una intervención de tipo `accion` con su indicación en `nota`.
-- **Revisión.** Vuelve a generar el capítulo en una carpeta nueva. Comprueba que los signos y las tildes se lean bien y que cada voz coincida con su viñeta.
+- Las cuatro coordenadas de `caja` indican izquierda, arriba, derecha y abajo como porcentajes de la imagen. Usa `cubrir` para tapar las letras originales sin tocar el contorno del globo.
+- Identifica al personaje en `voz`. Para una pausa o un gesto, añade una intervención de tipo `accion` con su indicación en `nota`.
+- Vuelve a generar el capítulo en una carpeta nueva. Comprueba que los signos y las tildes se lean bien y que cada voz coincida con su viñeta.
 
 Puedes ejecutar las pruebas de ambos modos con `python3 -m unittest discover -s tests -v`.
 
