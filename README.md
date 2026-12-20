@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/portada.jpg" width="100%" alt="Traducir Cómic. Vega y su copiloto Miso transmiten desde el espacio.">
+  <img src="docs/media/airlock-bound.jpg" width="100%" alt="Traducir Cómic. Un lobo blanco y Gale envuelto en llamas azules, en dos viñetas de Airlock Bound.">
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
   <a href="examples/guion.pdf">Abrir el guion</a>
 </p>
 
-## Una viñeta, dos voces
+## Cuatro viñetas, dos voces
 
-Vega intenta comunicarse con la Tierra. Miso, su copiloto, tiene una petición urgente.
+El rey se burla de las precauciones de su acompañante. Antes de responder, el hombre de la máscara da una calada a su pipa. Así se traduce y se ensaya una escena de [*Airlock Bound*](https://www.webtoons.com/en/canvas/airlock-bound-the-public-domain-web-comic/the-first-day-part-2/viewer?title_no=739919&episode_no=5&readingLanguageCode=en), de **Studio High Sea**.
 
 <table>
   <thead>
@@ -26,8 +26,8 @@ Vega intenta comunicarse con la Tierra. Miso, su copiloto, tiene una petición u
   </thead>
   <tbody>
     <tr>
-      <td width="50%"><a href="examples/original.jpg"><img src="examples/original.jpg" width="100%" alt="Vega pregunta “Mission control, do you read me?”. Miso responde “Loud and clear. Send tuna.”"></a></td>
-      <td width="50%"><a href="examples/comic.pdf"><img src="docs/media/traducida.jpg" width="100%" alt="Vega pregunta “Control de misión, ¿me reciben?”. Miso responde “¡Fuerte y claro! Envíen atún.”"></a></td>
+      <td width="50%"><a href="docs/media/original.png"><img src="docs/media/original.png" width="100%" alt="El rey cuestiona al hombre de la máscara, que fuma en silencio antes de responder. Escena original en inglés."></a></td>
+      <td width="50%"><a href="examples/comic.pdf"><img src="docs/media/traducida.png" width="100%" alt="El rey pregunta si teme que escapen y se venguen. El enmascarado responde que es imposible, pero más vale ser precavido."></a></td>
     </tr>
   </tbody>
 </table>
@@ -36,7 +36,7 @@ Vega intenta comunicarse con la Tierra. Miso, su copiloto, tiene una petición u
 
 **Modo doblaje** · Recibes el cómic con las voces al pie de cada página y un guion aparte. El número de viñeta te ayuda a ubicar cada intervención. Las acciones van entre corchetes y las indicaciones de voz, en cursiva.
 
-[![Fragmento del guion de Radio Órbita. Vega sonríe al hablar. Miso pulsa el botón rojo, hace una pausa y pide atún con voz de capitán.](docs/media/guion.png)](examples/guion.pdf)
+[![Guion de Airlock Bound. El rey habla con sorna. Se marca la pausa de la segunda viñeta y la respuesta seca del enmascarado.](docs/media/guion.png)](examples/guion.pdf)
 
 <p align="center">
   <a href="examples/comic.pdf"><strong>Ver el cómic en PDF</strong></a> &nbsp; ✦ &nbsp;
@@ -87,12 +87,12 @@ de los personajes en toda la serie.
 Cuando pidas varios capítulos, la entrega sigue la numeración de la obra. Así queda la carpeta de la demostración en modo doblaje.
 
 ```text
-01 - Una petición urgente/
-├── 01 - Cómic.pdf
-└── 01 - Guion de doblaje.pdf
+03 - El primer día · Parte 2 (fragmento)/
+├── 03 - Cómic.pdf
+└── 03 - Guion de doblaje.pdf
 ```
 
-## Prueba la escena de Radio Órbita
+## Prueba la escena de Airlock Bound
 
 Codex lee la escena, traduce los diálogos y ubica los globos. El script de Python compone los PDF a partir de una ficha con la traducción ya escrita. Puedes probar esa parte sin abrir Codex.
 
@@ -119,6 +119,10 @@ Puedes ejecutar las pruebas de ambos modos con `python3 -m unittest discover -s 
 
 [Guía de maquetación](references/maquetacion.md) · [Dirección de voces](references/doblaje.md) · [Instrucciones de la skill](SKILL.md)
 
----
+## Créditos del ejemplo
 
-La portada y la viñeta de *Radio Órbita* son ilustraciones originales generadas con IA para esta demostración. Los PDF y sus vistas previas se crearon con la ficha de ejemplo. La rotulación usa **Patrick Hand**, incluida bajo la [licencia SIL Open Font License](assets/OFL.txt).
+Las ilustraciones pertenecen a *Airlock Bound*, de **Studio High Sea**. El estudio indica en el [prólogo de WEBTOON](https://www.webtoons.com/en/canvas/airlock-bound-the-public-domain-web-comic/prologue/viewer?title_no=739919&episode_no=2&readingLanguageCode=en) que la obra es de dominio público y [acredita el dibujo a @lem00001 y el color a @stephengiannart](https://www.patreon.com/cw/StudioHighSea).
+
+- **Portada** · Dos recortes de las páginas 1 y 4 del prólogo, con el título de la skill en [Bangers](https://fonts.google.com/specimen/Bangers).
+- **Escena** · Las cuatro primeras viñetas de [*The First Day – Part 2*](https://www.webtoons.com/en/canvas/airlock-bound-the-public-domain-web-comic/the-first-day-part-2/viewer?title_no=739919&episode_no=5&readingLanguageCode=en). La traducción al español latino, la rotulación y las indicaciones para el elenco se prepararon para esta demostración.
+- **Globos** · La fuente Patrick Hand se incluye bajo la [licencia SIL Open Font License](assets/OFL.txt).

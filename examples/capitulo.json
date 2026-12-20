@@ -1,35 +1,124 @@
 {
-  "serie": "Radio Órbita",
-  "numero": 1,
-  "titulo": "Una petición urgente",
+  "serie": "Airlock Bound",
+  "numero": 3,
+  "titulo": "El primer día · Parte 2 (fragmento)",
   "idioma": "Español latino",
+  "autor": "Studio High Sea",
+  "url": "https://www.webtoons.com/en/canvas/airlock-bound-the-public-domain-web-comic/the-first-day-part-2/viewer?title_no=739919&episode_no=5&readingLanguageCode=en",
   "paginas": [
     {
-      "imagen": "original.jpg",
+      "imagen": "vineta-01.png",
       "tipo": "viñeta",
       "intervenciones": [
         {
-          "voz": "Vega",
-          "texto": "Control de misión, ¿me reciben?",
-          "nota": "Sonríe al hablar. Sube el tono al final de la pregunta.",
-          "caja": [5.5, 8.3, 47, 18.4],
-          "cubrir": [[13.6, 4.8, 40.3, 9.6], [6.4, 9.5, 48.5, 19.3]],
-          "fondo": "#FEFEFE",
-          "maximo": 38
-        },
+          "voz": "Rey",
+          "texto": "¡Bah! ¿Acaso temes que escapen y se venguen?",
+          "nota": "Con sorna. Marca «temes» como si fuera un desafío.",
+          "caja": [
+            48.1,
+            2.8,
+            96.3,
+            30.7
+          ],
+          "cubrir": [
+            [
+              54.4,
+              3.9,
+              89.1,
+              10.3
+            ],
+            [
+              49.1,
+              10,
+              95.4,
+              15.8
+            ],
+            [
+              45.7,
+              15.6,
+              98.1,
+              21.9
+            ],
+            [
+              51.4,
+              21.6,
+              92.9,
+              27.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "imagen": "vineta-02.png",
+      "tipo": "viñeta",
+      "intervenciones": [
         {
           "tipo": "accion",
-          "voz": "Miso",
-          "nota": "Pulsa el botón rojo. Breve silencio."
-        },
+          "voz": "Enmascarado",
+          "nota": "Se lleva la pipa a la máscara. Pausa antes de contestar."
+        }
+      ]
+    },
+    {
+      "imagen": "vineta-03.png",
+      "tipo": "viñeta",
+      "intervenciones": [
         {
-          "voz": "Miso",
-          "texto": "¡Fuerte y claro! Envíen atún.",
-          "nota": "Con voz de capitán. Haz una pausa antes de pedir el atún.",
-          "caja": [56.8, 34.4, 95.4, 44.5],
-          "cubrir": [[61, 31.2, 91.9, 40.5], [58.6, 40.2, 94.6, 45.5]],
-          "fondo": "#FEFEFE",
-          "maximo": 38
+          "voz": "Enmascarado",
+          "texto": "Imposible.",
+          "nota": "Seco y sin vacilar.",
+          "caja": [
+            2.8,
+            3,
+            38.2,
+            18.5
+          ],
+          "cubrir": [
+            [
+              3.7,
+              6.3,
+              37.6,
+              15.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "imagen": "vineta-04.png",
+      "tipo": "viñeta",
+      "intervenciones": [
+        {
+          "voz": "Enmascarado",
+          "texto": "Pero más vale ser precavido.",
+          "nota": "Suelta el humo. Baja el tono y alarga la última palabra.",
+          "caja": [
+            55.5,
+            2.5,
+            96.6,
+            28.8
+          ],
+          "cubrir": [
+            [
+              57.3,
+              4.8,
+              97.5,
+              12.6
+            ],
+            [
+              58.5,
+              12.2,
+              94.7,
+              20.5
+            ],
+            [
+              58.5,
+              19.7,
+              94.9,
+              26.8
+            ]
+          ]
         }
       ]
     }
