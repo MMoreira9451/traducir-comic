@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traducir cómics"
+  short_description: "Traduce cómics a PDF con guion de doblaje opcional"
+  default_prompt: "Usa $traducir-comic para traducir este cómic al español latino en modo normal."
